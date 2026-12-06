@@ -4,14 +4,14 @@ The Grids 2 reinvents the original [Grids](https://github.com/bart4223/Grids) wi
 
 ![](https://github.com/bart4223/Grids2/blob/main/images/Grids2.png) <br>
 
-## Drawing
+# Drawing
 ![](https://github.com/bart4223/Grids2/blob/main/images/GridsR0.gif)
 
-## Files
+# Files
 ![](https://github.com/bart4223/Grids2/blob/main/images/GridsR1.gif)
 
-## Images
+# Images
 ![](https://github.com/bart4223/Grids2/blob/main/images/GridsR2.gif)
 
-## Scripts and Console
+# Scripts and Console
 ![](https://github.com/bart4223/Grids2/blob/main/images/GridsR3.gif)
